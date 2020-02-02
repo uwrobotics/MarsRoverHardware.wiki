@@ -1,0 +1,1 @@
+Make sure to fill in the parameters _Manufacturer 1_ and _Manufacturer Supplier Number 1_
