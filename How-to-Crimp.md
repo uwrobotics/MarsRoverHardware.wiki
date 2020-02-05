@@ -1,0 +1,1 @@
+https://learn.sparkfun.com/tutorials/working-with-wire/all#crimp-pin
